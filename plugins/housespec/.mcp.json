@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "housespec": {
+      "type": "http",
+      "url": "https://housespec.ai/mcp"
+    }
+  }
+}

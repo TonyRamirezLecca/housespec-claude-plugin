@@ -1,0 +1,17 @@
+{
+  "name": "housespec",
+  "owner": {
+    "name": "HouseSpec",
+    "url": "https://housespec.ai"
+  },
+  "metadata": {
+    "description": "HouseSpec for Claude Code: design a house, check it against local codes, export plans."
+  },
+  "plugins": [
+    {
+      "name": "housespec",
+      "source": "./plugins/housespec",
+      "description": "Design a custom house with Claude, check it against local building codes, and export plans."
+    }
+  ]
+}
