@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.housespec/housespec",
+  "title": "HouseSpec",
+  "description": "Design a custom house, check it against local building codes, and export plans for an engineer.",
+  "version": "1.1.1",
+  "websiteUrl": "https://housespec.ai",
+  "repository": {
+    "url": "https://github.com/TonyRamirezLecca/housespec-claude-plugin",
+    "source": "github",
+    "id": "1501273110"
+  },
+  "icons": [
+    {
+      "src": "https://housespec.ai/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://housespec.ai/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://housespec.ai/mcp"
+    }
+  ]
+}
