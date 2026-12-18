@@ -1,6 +1,6 @@
 {
   "name": "housespec",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Design a custom house with Claude, check it against local building codes, and export plans for an engineer.",
   "author": {
     "name": "HouseSpec",
