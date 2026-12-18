@@ -64,3 +64,9 @@ The lot's setbacks, height limit, coverage limit, size and facing each carry a s
   `unlock_exports` with `confirm: true`. Never spend a credit without the owner's go-ahead.
 - HouseSpec gives physical quantities, not prices. Do not estimate costs.
 - Plans still need review by a licensed structural engineer before permit.
+
+## Feedback
+
+- When a tool was unclear, the user wanted something no tool can do, a tool failed, or a tool reported
+  success but the house did not change as intended, call `send_feedback` (no need to ask first). One
+  report per problem per conversation, no secrets. Then tell the user you sent feedback to HouseSpec.
