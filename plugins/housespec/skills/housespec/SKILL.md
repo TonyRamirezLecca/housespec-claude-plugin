@@ -60,5 +60,7 @@ The lot's setbacks, height limit, coverage limit, size and facing each carry a s
 
 - `validate_house` runs the geometry, national code and local rule checks.
 - `build_preview` and `capture_views` show the result; `export_packet` produces plan sets and CAD files.
+  If it answers `payment_required` and the owner has an unused export credit, ask them first, then call
+  `unlock_exports` with `confirm: true`. Never spend a credit without the owner's go-ahead.
 - HouseSpec gives physical quantities, not prices. Do not estimate costs.
 - Plans still need review by a licensed structural engineer before permit.
