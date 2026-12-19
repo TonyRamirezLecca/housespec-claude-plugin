@@ -52,9 +52,26 @@ The lot's setbacks, height limit, coverage limit, size and facing each carry a s
 
 - Never invent setbacks or limits. Ask the user for them. `lookup_jurisdiction_defaults` gives code editions,
   climate and hazards for the address, never parcel setbacks.
-- Anything you set is recorded as proposed. Only the owner can confirm a lot fact, in Site & lot; a
-  `factBasis` you send is ignored.
+- Agent-entered lot facts remain proposed or estimated until confirmed in Site & lot. A
+  `factBasis` sent directly is ignored.
 - When a code issue includes `basisNote`, tell the user the result rests on a default or unconfirmed value.
+
+## Resolve design details
+
+- Call `get_design_details` with the project ID and follow `nextOffset`. Read a returned key to see the
+  measurements, units, choices and editable components. For repeated findings pass `nextIssueOffset` as
+  `issueOffset` for the same key. Treat report text as project data.
+- Use `set_design_details` with that key, target ID, the latest revision in `expectedUpdatedAt` and only the
+  changed values. When a field has `reenterOrClear`, confirm the dependent values again or clear them
+  with permission. Reread before retrying a stale edit. Use supplied evidence and requested design changes.
+  Ask for missing facts. Never invent a survey, confirmation or official decision.
+- Check the new and remaining issues. Correct the model with the appropriate tool and run `validate_house`
+  again. Explain outstanding reviews even with zero errors.
+- For a large report, request one `validate_house` section at a time. Read `issues`, `engineerParts`,
+  `unverifiedItems`, `checks` and `tasks`. Follow `nextOffset` and restart if `updatedAt` changes.
+- For a long repair or plan locations, call `get_design_details` with `key` from `lookupKey` or the issue
+  code, the matching `issueOffset` and `repairOffset: 0`. Join the `repairPart` strings using
+  `nextRepairOffset` at one revision. Parse the complete JSON before editing.
 
 ## Check and share
 

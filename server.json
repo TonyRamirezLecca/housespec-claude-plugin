@@ -3,7 +3,7 @@
   "name": "ai.housespec/housespec",
   "title": "HouseSpec",
   "description": "Design a custom house, check it against local building codes, and export plans for an engineer.",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "websiteUrl": "https://housespec.ai",
   "repository": {
     "url": "https://github.com/TonyRamirezLecca/housespec-claude-plugin",
